@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SkyLab - High-Impact Video Editing for Creators & Brands">
+    <title>SkyLab | Visual Storytelling</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">SKY<span>LAB</span></div>
+        <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#services">Services</a>
+            <a href="#contact" class="btn btn-primary">Let's Talk</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <!-- abstract glowing background -->
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title">High-Impact Video Editing <br>for <span>Growth</span></h1>
+            <p class="hero-subtitle">We turn your raw footage into captivating narratives. Specialized for Startups,
+                Content Creators, and Bold Brands.</p>
+            <div class="hero-cta">
+                <a href="#work" class="btn btn-primary btn-large">View Portfolio</a>
+                <a href="#contact" class="btn btn-secondary btn-large">Start a Project</a>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <h3>50M+</h3>
+                    <p>Views Generated</p>
+                </div>
+                <div class="stat-item">
+                    <h3>200+</h3>
+                    <p>Videos Edited</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Infinite Scroll Design Showcase -->
+    <section class="marquee-section">
+        <div class="marquee-container">
+            <!-- First Track -->
+            <div class="marquee-track">
+                <div class="marquee-item"><img src="assets/graphic_poster.png" alt="Design Showcase 1"></div>
+                <div class="marquee-item"><img src="assets/thumb_gaming.png" alt="Design Showcase 2"></div>
+                <div class="marquee-item"><img src="assets/thumb_finance.png" alt="Design Showcase 3"></div>
+                <div class="marquee-item"><img src="assets/graphic_poster.png" alt="Design Showcase 4"></div>
+                <div class="marquee-item"><img src="assets/thumb_finance.png" alt="Design Showcase 5"></div>
+            </div>
+            <!-- Second Track (Duplicate for seamless loop) -->
+            <div class="marquee-track" aria-hidden="true">
+                <div class="marquee-item"><img src="assets/graphic_poster.png" alt="Design Showcase 1"></div>
+                <div class="marquee-item"><img src="assets/thumb_gaming.png" alt="Design Showcase 2"></div>
+                <div class="marquee-item"><img src="assets/thumb_finance.png" alt="Design Showcase 3"></div>
+                <div class="marquee-item"><img src="assets/graphic_poster.png" alt="Design Showcase 4"></div>
+                <div class="marquee-item"><img src="assets/thumb_finance.png" alt="Design Showcase 5"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Portfolio Section -->
+    <section id="work" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">Our <span>Magic</span></h2>
+            <p class="section-subtitle">We craft multi-format content designed to stop the scroll.</p>
+
+            <!-- Instagram Reels / Shorts -->
+            <div class="portfolio-category">
+                <div class="category-header">
+                    <h3>Instagram Reels & YouTube Shorts</h3>
+                    <p>Turn your short videos into captivating narratives with our editing magic.</p>
+                </div>
+                <div class="grid shorts-grid">
+                    <!-- Placeholder vertical divs for shorts -->
+                    <div class="short-card player-mock">
+                        <div class="play-btn"></div>
+                        <img src="assets/thumb_gaming.png" alt="Shorts 1"
+                            style="object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                    <div class="short-card player-mock">
+                        <div class="play-btn"></div>
+                        <img src="assets/thumb_finance.png" alt="Shorts 2"
+                            style="object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                    <div class="short-card player-mock">
+                        <div class="play-btn"></div>
+                        <img src="assets/graphic_poster.png" alt="Shorts 3"
+                            style="object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                    <div class="short-card player-mock">
+                        <div class="play-btn"></div>
+                        <img src="assets/thumb_finance.png" alt="Shorts 4"
+                            style="object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Long Form & Thumbnails -->
+            <div class="portfolio-category mt-80">
+                <div class="category-header">
+                    <h3>Thumbnails & Long-Form Video</h3>
+                    <p>First impressions matter - let our thumbnails do the talking.</p>
+                </div>
+                <div class="grid video-grid">
+                    <div class="video-card">
+                        <img src="assets/thumb_gaming.png" alt="Gaming Thumbnail">
+                        <div class="play-btn-small"></div>
+                    </div>
+                    <div class="video-card">
+                        <img src="assets/thumb_finance.png" alt="Finance Thumbnail">
+                        <div class="play-btn-small"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Graphic Design -->
+            <div class="portfolio-category mt-80">
+                <div class="category-header">
+                    <h3>Graphic Design</h3>
+                    <p>Your vision, our canvas - let's create remarkable graphics together</p>
+                </div>
+                <div class="grid graphics-grid">
+                    <div class="graphic-card">
+                        <img src="assets/graphic_poster.png" alt="Graphic Design Poster">
+                    </div>
+                    <div class="graphic-card">
+                        <img src="assets/thumb_gaming.png" alt="Graphic Design Element">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="cta-section">
+        <div class="container text-center">
+            <h2>Ready to skyrocket your reach?</h2>
+            <p>Let's collaborate on your next big project.</p>
+            <br>
+            <a href="mailto:hello@skylab.in" class="btn btn-primary btn-large">Contact Us Now</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2024 SkyLab. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
